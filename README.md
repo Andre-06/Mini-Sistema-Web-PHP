@@ -70,8 +70,8 @@ O sistema cria automaticamente estes usuários na primeira execução:
 | Usuário    | Senha     | Descrição          | Permissões Especiais |
 |------------|-----------|-------------------|---------------------|
 | admin      | admin123  | Administrador     | ✅ Pode cadastrar produtos e usuários |
-| user1      | user123   | Usuário Aluno     | ❌ Apenas visualizar |
-| joao       | joao123   | Usuário Professor | ❌ Apenas visualizar |
+| user1      | user123   | Usuário           | ❌ Apenas visualizar |
+| joao       | joao123   | Usuário           | ❌ Apenas visualizar |
 
 **Importante:** Apenas o usuário **admin** tem permissão para cadastrar novos produtos e usuários!
 
